@@ -1,6 +1,5 @@
-# renDev BE Trouble Shooting
+# ✔️ 자체 TURN 서버 구축
 
-### ✔️ 자체 TURN 서버 구축
 
 `**요구사항**`
 
