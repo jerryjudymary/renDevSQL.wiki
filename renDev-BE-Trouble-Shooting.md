@@ -35,31 +35,30 @@ coturn 라이브러리를 활용하면 매우 쉽게 EC2 인스턴스에 TURN �
 기존의 프로젝트 전체 조회 - 상세 조회 로직에서 다수의 자식 테이블 레코드를 JOIN으로 가져오는 데이터를 가공하면서 map과 foreach등의 반복 배열 메서드가 중첩되어 수많은 요소를 분해 - 결합하며 가독성이 떨어지고, 요소가 늘어날 수록 시간- 공간 복잡도 체감이 예상되므로, 기존 sequelize 쿼리와 JS 로직을 재고하여 API 명세상 응답 구조의 변화 없이 복잡도 해결 요구.
 
 <details>
-    **<summary>API 명세상 요구 응답 예시 보기</summary>**
+    <summary>API 명세상 요구 응답 예시 보기</summary>
 
 <details>
     <summary>- 프로젝트 전체 조회</summary>
 
-        ```jsx
-        { "projects":
-        	[
-        	 {
-        			"projectid": 36,
-        			"nickname": "닉네임",
-        			"title": "타이틀",
-        			"subscript": "요약글",
-        			"role": "backend",
-        			"start": "2022-07-04",
-        			"end": "2022-08-25",
-        			"createdAt": "2022-07-09 11:23:56",
-        			"skills": [
-        				"React", "AWS", "JavaScript"
-        			]
-        		}
-        	 …etc
-        	]
-        }
-        ```
+  `      { "projects":`
+        	`[`
+        	 `{`
+        			`"projectid": 36,`
+        			`"nickname": "닉네임",`
+        			`"title": "타이틀",`
+        			`"subscript": "요약글",`
+        			`"role": "backend",`
+        			`"start": "2022-07-04",`
+        			`"end": "2022-08-25",`
+        			`"createdAt": "2022-07-09 11:23:56",`
+        			`"skills": [`
+        				`"React", "AWS", "JavaScript"`
+        			`]`
+        		`}`
+        	 `…etc`
+        	`]`
+        `}`
+
 
 </details>
 
